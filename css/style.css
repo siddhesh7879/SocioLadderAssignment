@@ -1,0 +1,253 @@
+
+
+@font-face {
+  font-family: fira-sans-bold;
+  src: url(../fonts/fira-sans.bold.ttf);
+}
+
+@font-face {
+  font-family: fira-sans-book;
+  src: url(../Fonts/fira-sans.book.ttf);
+}
+
+@font-face {
+  font-family: fira-sans-extrabold;
+  src: url(../Fonts/fira-sans.extrabold.ttf);
+}
+
+@font-face {
+  font-family: fira-sans-itfira-sans-italic;
+  src: url(../Fonts/fira-sans.italic.ttf);
+}
+
+@font-face {
+  font-family: fira-sans-itfira-sans-medium;
+  src: url(../Fonts/fira-sans.medium.ttf);
+}
+
+@font-face {
+  font-family: fira-sans-itfira-sans-semiBold;
+  src: url(../Fonts/fira-sans.semibold.ttf);
+}
+
+@font-face {
+  font-family: MyriadPro-Regular;
+  src: url(../Fonts/MyriadPro-Regular_0.otf);
+}
+/* 
+body{width:1920px;} */
+.banner{background:url(../images/shutterstock_1175822491.jpg); background-size: cover;}
+.bgbanner{height:952px; border:1px solid red;}
+/* .test{border:1px solid red;} */
+/* .navSet{z-index:1040; width:100%; } */
+.logoSet{margin: 1.2% 3.3% auto;}
+.nav{font-family:fira-sans-itfira-sans-semiBold; margin-right:100px;}
+.menu_list{width:100%; font-family:fira-sans-itfira-sans-semiBold;margin-top:-17px;   font-size:100%; /* font-size:22px;padding-right: 3%; */}
+.menu_list li{margin:auto 1.1% auto 0%;}
+.setBtn{color:#000; /*padding: 0px 28px;*/}
+.setBtn:hover, .setBtn.active{background: #6da741; color: #fff;}
+.innerLeft{text-transform: uppercase;   padding-top:25%;}
+.innerRight{/*padding-right: 40px*/;margin:0 auto; padding: 0% 8%;} 
+.welcome{font-family:fira-sans-book; font-size:79.35px; line-height:30px;}
+/* .card{height:200px; background:red;} */
+/* .innerBanner{margin-top:-48%;} */
+.containBox{margin-top:-6.3%;}
+.to{font-size:55.35px; vertical-align:top;position: relative;top: 5px;}
+.innerContain{ color:#fff; float:right; padding-top: 26em;text-transform: uppercase;}
+.socio{font-family:fira-sans-extrabold; font-size:79.35px;vertical-align:top;}
+.arrow{position: relative; top: -50px;}
+.inrBannerSet{width:11%;}
+.Obox{background-color:rgba(229,215,190,0.9); font-family:fira-sans-book; padding:2%; /*min-width:600px;*/ }
+.hBox{color:#6da641; /*font-size:36px*/ color: #6da641; font-size: 160%; margin-left: 7%; }
+/* .formSec{width:45%;} */
+.form-control{background:transparent; border:1px solid #6d6e71; border-radius:0px; height: calc(1.5em + .75rem + 16px);}
+/* .innerRight{padding-top:5%;} */
+/* .custom-control-input.is-valid~.custom-control-label, .was-validated .custom-control-input:valid~.custom-control-label {
+  color: #28a745;
+} */
+.custom-control-input:checked~.custom-control-label::before, .custom-control-label::before{background-color: transparent;color: #fff;
+  border-color: #fff; }
+.custom-control-label{color:#fff;}
+.setSign{top:3em; position:relative;}
+.signUpBtn{font-size:32px; font-family:fira-sans-itfira-sans-medium; padding:0px 32px; background:#6da641; border:2px solid #fff;}
+.agree{font-size:14px; margin-top:10px;}
+.section1{font-family:fira-sans-book;}
+.banner{height:944px;}
+.setBold{font-family: fira-sans-itfira-sans-semiBold; font-size:21px;}
+.heading{font-size:48px;}
+.B-Box{border:1px solid red; width:100%;}
+.subTxt{font-size:21px;}
+.setCard{border:10px solid red; border-radius:30px; -webkit-border-radius:30px; -moz-border-radius:30px;margin: 38px 19px; height: 390px; width: 386px; text-align:center;}
+
+/* .inrCard{border: 10px solid #fff;border-radius: 30px; -webkit-border-radius:30px; -moz-border-radius:30px; margin: -3px; box-sizing: border-box;} */
+
+
+.square{display: inline-block;transform: rotate(45deg);background: #fff;position: absolute;left: -35px;top: 144px;width: 64px;height: 64px;}
+.square_1{border-right: 5px solid blue; border-top: 5px solid blue; width: 32px; height: 33px; display: inline-block; padding:10px; margin:10px;}
+.setGreenBox{border:10px solid #00bdb1;}
+.setGreen{border-right:10px solid #00bdb1; border-top:10px solid #00bdb1;}
+.setGreen_1{border-right:5px solid #00bdb1; border-top:5px solid #00bdb1;}
+
+.setYelBox{border:10px solid #ffaa00;}
+.setYel{border-right:10px solid #ffaa00; border-top:10px solid #ffaa00;}
+.setYel_1{border-right:5px solid #ffaa00; border-top:5px solid #ffaa00;}
+
+.setGreyBox{border:10px solid #808285;}
+.setGrey{border-right:10px solid #808285; border-top:10px solid #808285;}
+.setGrey_1{border-right:5px solid #808285; border-top:5px solid #808285; font-size:32px; text-transform: uppercase;}
+
+
+.iconSet{width: 100px;height: 100px;margin: 52px auto 27px;}
+.sqrTitle{font-size:36px;}
+.inBriefSqr{font-size:21px;  margin: auto 6%;}
+.tagSubPlan{border: 6px solid #6FAA43;color: #6FAA43;margin-top: 2%;font-size: 32px;text-transform: uppercase;padding: 10px 63px;}
+.devider{border-top:2px solid #BCBEC0; margin: 3.4% 10.5%;}
+.rectSet{width: 407px;height: 50px;margin-top: 6%;margin-left: -6.3%;border-top: 2px solid #BCBEC0;border-right: 2px solid #BCBEC0;position: relative;left: -7%;}
+.rectSet_1{ width: 407px;height: 50px;margin-top: 6%;border-top: 2px solid #BCBEC0;border-left: 2px solid #BCBEC0;position: relative;left: 18%;z-index: 1;}
+.boxContentLeft{width: 82%; margin-left: 4%; margin-top: 23px;}
+.reactinnerBox{width: 160px; height: 160px; background: #FFDD00; position: relative;left: 42%;top: -84px;border: 23px solid #fff; padding:10px;}
+.reactinnerBox_1{width: 160px; height: 160px; background: #8DC63F; position: relative;left: 25%;top: -84px;border: 23px solid #fff; padding:10px;}
+.tagSet{font-size:36px;}
+.boxContentRight{margin-top:4%;}
+.tagInBrief{font-size:21px;}
+.boxContain{margin-left:6%;}
+.boxIcon{width:60px; height:60px;}
+.listSection{font-family:fira-sans-book; font-size:21px;}
+.listBox{background:#FFDD00;}
+.bgClass{background: url(../images/bg.jpg);background-repeat: no-repeat;background-size: cover;}
+.list-group-item{background-color:transparent;}
+.FAQ{padding-right: 100px;height: 400px;overflow: auto;}
+.dollarWhite{width: 244px;height: 244px;position: absolute;top: -173px;right: -134px;}
+.footerSection{background:#6FAA43; color:#fff;}
+/* ---------------------------------------- */
+/* width */
+.scroller::-webkit-scrollbar {
+  width: 20px;
+}
+
+/* Track */
+.scroller::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey; 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+.scroller::-webkit-scrollbar-thumb {
+  background: #267EC1; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+.scroller::-webkit-scrollbar-thumb:hover {
+  background: #267EC1; 
+}
+
+.scroller {
+  overflow-y: scroll;
+  scrollbar-color: #267EC1;
+  scrollbar-width: thin;
+}
+
+.textColor{color:#1C75BC;}
+.phone, .mail, .trueRound {width:26px; height:26px; display:inline-block; margin:10px;}
+.rightLink span a {color:#fff; text-decoration: none;}
+.footerArrow{width: 249px;position: absolute;top:-103%;right: 0;}
+
+.carousel-control-next-icon{background-image: url(../images/rightArrow.svg);  width:30px; height:30px;position: relative;right: -40%;}
+.carousel-control-prev-icon{background-image: url(../images/leftArrow.svg); width:30px; height:30px;position: relative;right: 40%;}
+.footerArrow{top:-24%;}
+/*form */
+.form-control:focus{background-color:#495057; color:#fff;}
+
+@media (max-width: 1699.98px) { 
+/* .containBox{min-width:385px;} */
+.welcome{font-size:40px;}
+.to{font-size: 33.35px;}
+.socio{font-size:50px;} 
+.signUpBtn{font-size:20px; padding-top:5px; padding-bottom:5px;}  
+
+}
+
+@media (max-width: 1366.98px) { 
+  .setBtn{padding:0px 21px;}
+  .form-control{height: calc(1.5em + .75rem + 2px);}
+  .innerContain{padding-top: 18em; }
+  .arrow{width:130px;}
+  .setSign{position:absolute; top:-8px; }
+  .banner{height:700px;}
+  .setCard{width: 270px;height: 270px;}
+  .iconSet{width: 55px;height: 44px; margin: 18px auto 10px;}
+  .sqrTitle{font-size:26px;} 
+  .inBriefSqr{font-size:16px;} 
+  .setGreenBox{border:7px solid #00bdb1;}
+  .setGreen{border-right: 7px solid #00bdb1;
+          border-top: 7px solid #00bdb1;}
+  .setYelBox{border:7px solid #ffaa00; }    
+  .setYel{
+    border-right: 7px solid #ffaa00;
+    border-top: 7px solid #ffaa00;
+  }  
+  .setGreyBox{border: 7px solid #808285;}
+  .setGrey{border-right: 7px solid #808285; border-top: 7px solid #808285;}
+  .square{top:108px; width: 44px; height: 44px; left:-24px;}
+  .square_1{width: 24px; height: 24px; display: inline-block; margin: 6px;}
+} 
+}
+
+/* // Large devices (desktops, less than 1200px) */
+
+@media (max-width: 1199.98px) { 
+.signUpBtn{padding: 5px 10px;}
+
+}
+
+/* // Medium devices (tablets, less than 992px) */
+
+@media (max-width: 991.98px) { 
+  .innerRight{padding:0px;}
+  .arrow{display:none;}
+  .welcome {font-size: 28px;}
+  .to {font-size: 16.35px;}
+  .socio {font-size: 40px;}
+  .arrow{width: 108px;} 
+  .setCard{width: 197px;height: 282px;} 
+  .square{
+    left: -22px;
+    width: 40px;
+    height: 40px;
+    top:104px;
+  } 
+  .square_1{  width: 5px;
+    display: inline-block;
+    padding: 7px;
+    margin: 6px;}
+    .rectSet{width:300px;}
+    .heading{font-size:34px;}
+    .dollarWhite{right:0;}
+    .footerArrow{top:0%;}
+}
+
+ /* // Small devices (landscape phones, less than 768px) */
+@media (max-width: 767.98px) { 
+                              .nav{margin: 20px 0;}
+                              .innerContain{padding-top:10em;padding-top: 2em;float: left;margin-left: 4em;}
+                              .banner {height: 1000px;}
+                              .iconSet { width: 50px;height: 50px; margin: 10px auto 10px;} 
+                              .setCard{ width: 270px;height: 270px; margin:10px auto;}
+                              .inBriefSqr{margin-top:10px;}
+                              .rectSet,.rectSet_1 {border:0px solid #fff; width:auto;}
+                              .reactinnerBox_1{left:0;}
+                              
+                              }                           
+
+
+/* // Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) { 
+.agree{margin-top:-4px;}
+.tagSubPlan{font-size:16px;}
+.heading{font-size:24px;}
+.subTxt{font-size:16px;}
+.nav li{width:100%;}
+}
+/* // Extra large devices (large desktops)
+// No media query since the extra-large breakpoint has no upper bound on its width */
